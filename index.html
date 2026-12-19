@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f2ed">
+  <meta name="description" content="Invitación al matrimonio de Shirley y Osmar. 16 de enero de 2027.">
+  <title>Shirley &amp; Osmar | Nuestra boda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+  <!-- Sobre de apertura: la música comienza después del clic del invitado -->
+  <div class="opening-screen" id="opening-screen">
+    <div class="opening-florals" aria-hidden="true"></div>
+    <div class="envelope" id="envelope">
+      <div class="envelope-back"></div>
+      <div class="envelope-letter">
+        <span class="letter-small">Estás invitado a nuestra boda</span>
+        <h1>Shirley <span>&amp;</span> Osmar</h1>
+        <p>16 · 01 · 2027</p>
+        <div class="letter-flourish">✦　♡　✦</div>
+      </div>
+      <div class="envelope-flap"></div>
+      <div class="envelope-front"></div>
+      <div class="envelope-seal">S <span>&amp;</span> O</div>
+    </div>
+    <p class="opening-message">Tenemos algo especial para ti</p>
+    <button id="open-invitation" class="open-button">Abrir invitación <span>♡</span></button>
+    <p class="opening-date">16 de enero · 2027</p>
+  </div>
+
+  <audio id="background-music" loop preload="none">
+    <source src="assets/music/musica.mp3" type="audio/mpeg">
+  </audio>
+  <button id="music-toggle" class="music-toggle" aria-label="Pausar música" title="Pausar o reproducir música">♫</button>
+
+  <div class="page-shell">
+    <header class="hero" id="inicio">
+      <div class="hero-floral hero-floral-left" aria-hidden="true"></div>
+      <div class="hero-floral hero-floral-right" aria-hidden="true"></div>
+      <p class="eyebrow reveal">Con la bendición de Dios y nuestros queridos padres</p>
+      <p class="hero-kicker reveal">Tenemos el honor de invitarte a celebrar</p>
+      <h1 class="reveal">Shirley <span>&amp;</span> Osmar</h1>
+      <p class="hero-subtitle reveal">¡Nos casamos!</p>
+      <div class="hero-rule reveal"><span>♡</span></div>
+      <p class="date-line reveal">16 · 01 · 2027</p>
+      <p class="hero-location reveal">Los Algarrobos · Picsi</p>
+      <a class="button button-outline reveal" href="#invitacion">Descubrir nuestra historia <span>↓</span></a>
+      <div class="hero-bottom-ornament" aria-hidden="true">❧　✧　❧</div>
+    </header>
+
+    <main id="invitacion">
+      <section class="intro section reveal">
+        <p class="script-label">Un día para recordar</p>
+        <h2>¡Nos unimos en matrimonio!</h2>
+        <p class="intro-copy">Hay momentos en la vida que se vuelven inolvidables cuando los compartimos con las personas que queremos. Nos encantaría contar contigo en este día tan especial.</p>
+        <div class="countdown-wrap">
+          <p class="small-caps">Falta muy poco</p>
+          <div class="countdown" aria-label="Cuenta regresiva">
+            <div><strong id="days">000</strong><span>Días</span></div>
+            <div><strong id="hours">00</strong><span>Horas</span></div>
+            <div><strong id="minutes">00</strong><span>Minutos</span></div>
+            <div><strong id="seconds">00</strong><span>Segundos</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section reveal">
+        <p class="script-label">Nuestra historia</p>
+        <h2>Un amor para siempre</h2>
+        <p class="section-intro">Cada recuerdo nos trajo hasta este momento.</p>
+        <div class="photo-gallery">
+          <figure class="gallery-photo photo-large"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85" alt="Decoración floral de boda, imagen de ejemplo"><figcaption>Un día lleno de amor</figcaption></figure>
+          <figure class="gallery-photo"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85" alt="Pareja celebrando su boda, imagen de ejemplo"></figure>
+          <figure class="gallery-photo"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=85" alt="Flores de boda, imagen de ejemplo"></figure>
+        </div>
+        <p class="image-note">Fotografías ilustrativas. Serán reemplazadas por nuestras fotos.</p>
+      </section>
+
+      <section class="section family reveal">
+        <p class="script-label">Con la bendición de Dios</p>
+        <h2>Nuestras familias</h2>
+        <div class="family-grid">
+          <article class="family-card bride-card"><span class="card-flower">✿</span><h3>Padres de la novia</h3><p>José Yrene Ypanaque Reyes <span class="cross">†</span></p><p>Carmen Rosa Flores Serna</p></article>
+          <article class="family-card groom-card"><span class="card-flower">✿</span><h3>Padres del novio</h3><p>Juan---- Espino Vásquez</p><p>Rosa Marcelo Gonzáles</p></article>
+        </div>
+        <div class="people-list">
+          <div class="person-group"><span class="line-icon">♡</span><h3>Padrinos de aros</h3><p>Juan Manuel Espino Marcelo</p><p>Zayra Del Rosario Mendoza Fernández de Espino</p></div>
+          <div class="person-group"><span class="line-icon lavender-icon">✧</span><h3>Nuestros testigos</h3><p>Gregorio Marcelo Gonzáles</p><p>Marylin Espinoza Balvin</p></div>
+          <div class="person-group"><span class="line-icon peach-icon">❀</span><h3>Madrina de bouquet</h3><p>Milagros Natali Ypanaque Flores</p></div>
+        </div>
+      </section>
+
+      <section class="section event-section reveal">
+        <p class="script-label">Celebremos juntos</p>
+        <h2>Ceremonia y recepción</h2>
+        <div class="event-card">
+          <div class="event-photo"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=85" alt="Jardín para celebración de boda, imagen de ejemplo"></div>
+          <div class="event-details"><span class="venue-icon">⌂</span><h3>“Los Algarrobos”</h3><p>Calle Cajamarca #298 – Los Algarrobos</p><p>Picsi</p><a class="button button-solid" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Los+Algarrobos+Calle+Cajamarca+298+Picsi+Peru">Ver ubicación <span>↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="section dress-section reveal">
+        <p class="script-label">Una celebración elegante</p><h2>Código de vestimenta</h2>
+        <div class="dress-pill"><span class="dress-icon">♧</span><div><span class="small-caps">Dress code</span><p class="dress-word">Formal</p></div><span class="dress-flower">✿</span></div>
+      </section>
+
+      <section class="section itinerary-section reveal">
+        <p class="script-label">Acompáñanos en cada momento</p><h2>Itinerario</h2>
+        <div class="itinerary-layout">
+          <div class="timeline">
+            <div class="timeline-item"><span class="timeline-icon peach-bg">⌂</span><div><h3>Recepción</h3><p>1:00 p. m.</p></div></div>
+            <div class="timeline-item"><span class="timeline-icon olive-bg">♧</span><div><h3>Ceremonia civil</h3><p>2:00 p. m.</p></div></div>
+            <div class="timeline-item"><span class="timeline-icon lavender-bg">♡</span><div><h3>Almuerzo</h3><p>3:00 p. m.</p></div></div>
+            <div class="timeline-item"><span class="timeline-icon pink-bg">♫</span><div><h3>Baile</h3><p>4:00 p. m.</p></div></div>
+          </div>
+          <div class="gift-mini"><span class="gift-symbol">♧</span><p class="script-label">Regalos</p><h3>Tu presencia es nuestro mejor regalo</h3><p>Pero si deseas hacernos un obsequio, te compartimos estas direcciones:</p><div class="address-list"><p><span>01</span> Ayacucho #1056 – José L. Ortiz, Chiclayo</p><p><span>02</span> Calle Santa Rosa #463 – Picsi</p></div></div>
+        </div>
+      </section>
+
+      <section class="section rsvp-section reveal">
+        <div class="rsvp-flower" aria-hidden="true">❧</div>
+        <p class="script-label">Nos haría muy felices contar contigo</p><h2>Confirmación de asistencia</h2>
+        <p>Tu presencia es muy importante para nosotros. Por favor, confirma tu asistencia lo antes posible.</p>
+        <a class="button button-solid whatsapp-button" id="rsvp-link" href="https://wa.me/51953211384" target="_blank" rel="noopener"><span class="whatsapp-icon">◉</span> Confirmar por WhatsApp <span>♡</span></a>
+        <p class="rsvp-note" id="rsvp-note">Se abrirá WhatsApp con un mensaje listo para enviar.</p>
+      </section>
+    </main>
+
+    <footer class="footer reveal">
+      <div class="footer-ornament">❧　♡　❧</div><p class="script-label">¡Te esperamos!</p><h2>Shirley <span>&amp;</span> Osmar</h2>
+      <p>Con mucho amor, queremos vivir este momento rodeados de las personas que forman parte de nuestra historia.</p><p class="footer-date">16 · 01 · 2027</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
